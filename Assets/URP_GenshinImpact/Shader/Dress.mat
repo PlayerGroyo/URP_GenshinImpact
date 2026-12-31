@@ -35,12 +35,20 @@ Material:
         m_Texture: {fileID: 2800000, guid: 19f7337ae47d25c49990c8969b8196bc, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
+    - _MetalMap:
+        m_Texture: {fileID: 2800000, guid: 17f6ae7c87c28334a991fb3fc90711c4, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - _NormalMap:
         m_Texture: {fileID: 2800000, guid: c6fe7b9e9e56a2a45a0e02831e21f523, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _ShadowRamp:
         m_Texture: {fileID: 2800000, guid: c7f92d00064f4ff1a95d3d882f881e9e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _metalMap:
+        m_Texture: {fileID: 2800000, guid: 17f6ae7c87c28334a991fb3fc90711c4, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _ramp:
@@ -50,11 +58,17 @@ Material:
     m_Ints: []
     m_Floats:
     - _Ramp: 0.15
+    - _bright: 0.99
+    - _dark: 0.18
     - _dayAndNight: 0
+    - _gloss: 1
+    - _glossStrength: 0.414
+    - _grey: 0.77
     - _lightmapA0: 1
     - _lightmapA1: 4
     - _lightmapA2: 3
     - _lightmapA3: 5
     - _lightmapA4: 2
-    m_Colors: []
+    m_Colors:
+    - _metalMapColor: {r: 0.3764706, g: 0.20784314, b: 0.09411765, a: 1}
   m_BuildTextureStacks: []

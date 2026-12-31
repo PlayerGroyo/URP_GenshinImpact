@@ -35,6 +35,10 @@ Material:
         m_Texture: {fileID: 2800000, guid: 19f7337ae47d25c49990c8969b8196bc, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
+    - _MetalMap:
+        m_Texture: {fileID: 2800000, guid: 17f6ae7c87c28334a991fb3fc90711c4, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - _NormalMap:
         m_Texture: {fileID: 2800000, guid: 6fd9525ae5c54784eb1753e325b14e23, type: 3}
         m_Scale: {x: 1, y: 1}
@@ -65,5 +69,6 @@ Material:
     - _lightmapA2: 3
     - _lightmapA3: 5
     - _lightmapA4: 2
-    m_Colors: []
+    m_Colors:
+    - _metalMapColor: {r: 0.3764706, g: 0.20784314, b: 0.09411765, a: 1}
   m_BuildTextureStacks: []
